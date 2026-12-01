@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "redfox-hat-trinket",
+  "version": "${version}",
+  "name": "RedFox's Hat Trinket",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/redfox-hat-trinket/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "com.redfox.rht.client.RedFoxHatTrinketClient"
+    ],
+    "main": [
+      "com.redfox.rht.RedFoxHatTrinket"
+    ]
+  },
+  "mixins": [
+    "redfox-hat-trinket.mixins.json",
+    {
+      "config": "redfox-hat-trinket.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
