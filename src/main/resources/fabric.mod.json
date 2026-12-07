@@ -9,9 +9,6 @@
   "icon": "assets/redfox-hat-trinket/icon.png",
   "environment": "*",
   "entrypoints": {
-    "client": [
-      "com.redfox.rht.client.RedFoxHatTrinketClient"
-    ],
     "main": [
       "com.redfox.rht.RedFoxHatTrinket"
     ]
