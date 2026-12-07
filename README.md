@@ -26,7 +26,7 @@ To add a hat model to the list of allowed models for the face and hat slots, you
 Inside `item_models`, you add a list of all item models (fully qualified with your resource pack's namespace) that are allowed for that slot.  
 
 ### How to get the items in minecraft
-To get the items in minecraft, follow the following command:
+To get the items in minecraft, use the following command:
 ```text
 /give @s minecraft:carved_pumpkin[minecraft:item_model="<your item model>",trinkets:equipment={asset_id:"redfox-hat-trinket:head",equip_on_interact:true}]
 ```
