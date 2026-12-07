@@ -6,5 +6,7 @@ public class RedFoxHatTrinket implements ModInitializer {
 
     @Override
     public void onInitialize() {
+        ModRegistries.init();
+        SlotGate.init();
     }
 }

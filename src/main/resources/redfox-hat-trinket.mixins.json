@@ -1,14 +1,12 @@
 {
   "required": true,
-  "minVersion": "0.8",
   "package": "com.redfox.rht.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
+    "LivingEntityCaptureMixin",
+    "LivingEntityGazeFixMixin"
   ],
   "injectors": {
     "defaultRequire": 1
-  },
-  "overwrites": {
-    "requireAnnotations": true
   }
 }

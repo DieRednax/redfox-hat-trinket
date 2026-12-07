@@ -3,10 +3,9 @@
   "id": "redfox-hat-trinket",
   "version": "${version}",
   "name": "RedFox's Hat Trinket",
-  "description": "",
-  "authors": [],
-  "contact": {},
-  "license": "All-Rights-Reserved",
+  "description": "A mod that allows for a hat and a face slot. This allows you to equip custom hats while still wearing a helmet.",
+  "authors": ["RedFox"],
+  "license": "MIT",
   "icon": "assets/redfox-hat-trinket/icon.png",
   "environment": "*",
   "entrypoints": {
@@ -18,16 +17,12 @@
     ]
   },
   "mixins": [
-    "redfox-hat-trinket.mixins.json",
-    {
-      "config": "redfox-hat-trinket.client.mixins.json",
-      "environment": "client"
-    }
+    "redfox-hat-trinket.mixins.json"
   ],
   "depends": {
     "fabricloader": ">=${loader_version}",
     "fabric-api": "*",
     "minecraft": "${minecraft_version}",
-    "trinkets-updated": "4.2.1+26.3"
+    "trinkets_updated": "4.2.1+26.3"
   }
 }
