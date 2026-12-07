@@ -11,7 +11,7 @@ It accomplishes this by use of the [Trinkets Updated](https://modrinth.com/mod/e
 
 ## How to use and customize
 ### Customization by data-pack
-To add a hat model to the list of allowed models for the face and hat slot, you will have to use a datapack:
+To add a hat model to the list of allowed models for the face and hat slots, you will have to use a datapack:
 1. Create an empty datapack with a `data/<namespace>` folder and a `pack.mcmeta` file (For more information, see the [Minecraft Wiki](https://minecraft.wiki/w/Tutorial:Creating_a_data_pack)).
 2. Create `redfox-hat-trinket/slot_models/hat_models.json` for hats and `redfox-hat-trinket/slot_models/face_models.json` for face-accessories.
 3. Both follow the same format:
