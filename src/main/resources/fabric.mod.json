@@ -20,6 +20,6 @@
     "fabricloader": ">=${loader_version}",
     "fabric-api": "*",
     "minecraft": "${minecraft_version}",
-    "trinkets_updated": "4.2.1+26.3"
+    "trinkets_updated": "4.3.0+26.4"
   }
 }
